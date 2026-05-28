@@ -1,0 +1,9 @@
+---
+- hosts: web
+  become: no
+
+  tasks:
+
+    - name: Print deployment message
+      debug:
+        msg: "Application deployed successfully"
